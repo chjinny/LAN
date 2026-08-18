@@ -1,3 +1,5 @@
+
+
 # LAN: Learning to Adapt Noise for Image Denoising
 Changjin Kim, Tae Hyun Kim, Sungyong Baik
 
@@ -35,7 +37,7 @@ python prepare.py
 
 ## Adaptation
 ```bash
-python main.py --method {lan, finetune} --self-loss {zsn2n, nbr2nbr}
+python main.py --method {lan, finetune} --self_loss {zsn2n, nbr2nbr}
 ```
 
 ## Citation
